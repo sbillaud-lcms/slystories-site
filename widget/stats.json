@@ -1,37 +1,45 @@
 {
- "at": "2026-12-18T08:36:31Z",
+ "at": "2026-12-18T19:20:26Z",
  "videos": [
+  {
+   "id": "XNj_2O-gdc8",
+   "title": "The electric trike that put riders at lorry-wheel height",
+   "url": "https://www.youtube.com/shorts/XNj_2O-gdc8",
+   "views": 1,
+   "published_at": "2026-12-18T18:00:31Z",
+   "fetched_at": "2026-12-18T19:15:57+00:00"
+  },
   {
    "id": "dNTC2kFStWQ",
    "title": "A cardboard crowd that scared the Beatles' record label",
    "url": "https://www.youtube.com/shorts/dNTC2kFStWQ",
-   "views": 159,
+   "views": 475,
    "published_at": "2026-12-17T22:00:31Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "lW4XiExcpJM",
    "title": "A DJ played one Queen tape 14 times in two days",
    "url": "https://www.youtube.com/shorts/lW4XiExcpJM",
-   "views": 357,
+   "views": 553,
    "published_at": "2026-12-17T18:00:20Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "83VcVF4FqvA",
    "title": "The clay army's weapons came with makers' names",
    "url": "https://www.youtube.com/shorts/83VcVF4FqvA",
-   "views": 775,
+   "views": 922,
    "published_at": "2026-12-16T22:00:33Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "pHV56FfqqlE",
    "title": "Nintendo began with hand-made flower playing cards",
    "url": "https://www.youtube.com/shorts/pHV56FfqqlE",
-   "views": 49,
+   "views": 51,
    "published_at": "2026-12-16T18:00:26Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "GvjWNZPnHgk",
@@ -39,15 +47,15 @@
    "url": "https://www.youtube.com/shorts/GvjWNZPnHgk",
    "views": 975,
    "published_at": "2026-12-15T22:00:02Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "6pykAmIhY6M",
    "title": "Bikers with pool cues guarded a free Rolling Stones concert",
    "url": "https://www.youtube.com/shorts/6pykAmIhY6M",
-   "views": 1008,
+   "views": 1010,
    "published_at": "2026-12-15T18:00:29Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "qMEbg8Xfzik",
@@ -55,7 +63,7 @@
    "url": "https://www.youtube.com/shorts/qMEbg8Xfzik",
    "views": 985,
    "published_at": "2026-12-14T22:00:37Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "1ggm_B5Snbo",
@@ -63,7 +71,7 @@
    "url": "https://www.youtube.com/shorts/1ggm_B5Snbo",
    "views": 79,
    "published_at": "2026-12-14T18:00:01Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "AP0Xb5E25Aw",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/AP0Xb5E25Aw",
    "views": 159,
    "published_at": "2026-12-13T22:00:32Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "eI6B1UyE6NQ",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/eI6B1UyE6NQ",
    "views": 263,
    "published_at": "2026-12-13T18:00:22Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   },
   {
    "id": "qSaNJlkza2A",
@@ -87,36 +95,29 @@
    "url": "https://www.youtube.com/shorts/qSaNJlkza2A",
    "views": 1034,
    "published_at": "2026-12-12T22:00:22Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
-  },
-  {
-   "id": "8lhhbQaj7Lk",
-   "title": "A rock band played Copenhagen as 'The Nobs' in 1970",
-   "url": "https://www.youtube.com/shorts/8lhhbQaj7Lk",
-   "views": 968,
-   "published_at": "2026-12-12T18:00:16Z",
-   "fetched_at": "2026-12-18T08:32:46+00:00"
+   "fetched_at": "2026-12-18T19:15:57+00:00"
   }
  ],
  "next": [
-  {
-   "id": "XNj_2O-gdc8",
-   "title": "The electric trike that put riders at lorry-wheel height",
-   "url": "https://www.youtube.com/shorts/XNj_2O-gdc8",
-   "publish_at": "2026-12-18T18:00:00Z"
-  },
   {
    "id": "CGyog3qUTuE",
    "title": "Men in dresses smashed toll gates in 1840s south and west Wales",
    "url": "https://www.youtube.com/shorts/CGyog3qUTuE",
    "publish_at": "2026-12-18T22:00:00Z"
+  },
+  {
+   "id": "u9OdGPSFZdQ",
+   "title": "The filler song that gave Black Sabbath's album its name",
+   "url": "https://www.youtube.com/shorts/u9OdGPSFZdQ",
+   "publish_at": "2026-12-19T18:00:00Z",
+   "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/u9OdGPSFZdQ.jpg"
   }
  ],
  "run": {
-  "at": "2026-12-18T08:36:31Z",
-  "mode": "morning",
+  "at": "2026-12-18T19:20:26Z",
+  "mode": "evening",
   "ok": true,
-  "produced": 0,
-  "target": 0
+  "produced": 2,
+  "target": 2
  }
 }
