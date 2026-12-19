@@ -1,45 +1,53 @@
 {
- "at": "2026-12-19T08:34:55Z",
+ "at": "2026-12-19T19:27:39Z",
  "videos": [
+  {
+   "id": "u9OdGPSFZdQ",
+   "title": "The filler song that gave Black Sabbath's album its name",
+   "url": "https://www.youtube.com/shorts/u9OdGPSFZdQ",
+   "views": 1,
+   "published_at": "2026-12-19T18:00:13Z",
+   "fetched_at": "2026-12-19T19:13:47+00:00"
+  },
   {
    "id": "CGyog3qUTuE",
    "title": "Men in dresses smashed toll gates in 1840s south and west Wales",
    "url": "https://www.youtube.com/shorts/CGyog3qUTuE",
-   "views": 132,
+   "views": 176,
    "published_at": "2026-12-18T22:00:01Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "XNj_2O-gdc8",
    "title": "The electric trike that put riders at lorry-wheel height",
    "url": "https://www.youtube.com/shorts/XNj_2O-gdc8",
-   "views": 61,
+   "views": 75,
    "published_at": "2026-12-18T18:00:31Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "dNTC2kFStWQ",
    "title": "A cardboard crowd that scared the Beatles' record label",
    "url": "https://www.youtube.com/shorts/dNTC2kFStWQ",
-   "views": 707,
+   "views": 759,
    "published_at": "2026-12-17T22:00:31Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "lW4XiExcpJM",
    "title": "A DJ played one Queen tape 14 times in two days",
    "url": "https://www.youtube.com/shorts/lW4XiExcpJM",
-   "views": 665,
+   "views": 698,
    "published_at": "2026-12-17T18:00:20Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "83VcVF4FqvA",
    "title": "The clay army's weapons came with makers' names",
    "url": "https://www.youtube.com/shorts/83VcVF4FqvA",
-   "views": 924,
+   "views": 925,
    "published_at": "2026-12-16T22:00:33Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "pHV56FfqqlE",
@@ -47,23 +55,23 @@
    "url": "https://www.youtube.com/shorts/pHV56FfqqlE",
    "views": 53,
    "published_at": "2026-12-16T18:00:26Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "GvjWNZPnHgk",
    "title": "The album cover with a prism that stayed on the charts for years",
    "url": "https://www.youtube.com/shorts/GvjWNZPnHgk",
-   "views": 981,
+   "views": 983,
    "published_at": "2026-12-15T22:00:02Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "6pykAmIhY6M",
    "title": "Bikers with pool cues guarded a free Rolling Stones concert",
    "url": "https://www.youtube.com/shorts/6pykAmIhY6M",
-   "views": 1012,
+   "views": 1013,
    "published_at": "2026-12-15T18:00:29Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "qMEbg8Xfzik",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/qMEbg8Xfzik",
    "views": 986,
    "published_at": "2026-12-14T22:00:37Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "1ggm_B5Snbo",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/1ggm_B5Snbo",
    "views": 79,
    "published_at": "2026-12-14T18:00:01Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   },
   {
    "id": "AP0Xb5E25Aw",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/AP0Xb5E25Aw",
    "views": 159,
    "published_at": "2026-12-13T22:00:32Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
-  },
-  {
-   "id": "eI6B1UyE6NQ",
-   "title": "The free hedgehog that gave Nintendo real competition",
-   "url": "https://www.youtube.com/shorts/eI6B1UyE6NQ",
-   "views": 263,
-   "published_at": "2026-12-13T18:00:22Z",
-   "fetched_at": "2026-12-19T08:33:03+00:00"
+   "fetched_at": "2026-12-19T19:13:47+00:00"
   }
  ],
  "next": [
-  {
-   "id": "u9OdGPSFZdQ",
-   "title": "The filler song that gave Black Sabbath's album its name",
-   "url": "https://www.youtube.com/shorts/u9OdGPSFZdQ",
-   "publish_at": "2026-12-19T18:00:00Z",
-   "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/u9OdGPSFZdQ.jpg"
-  },
   {
    "id": "fBTPbHiNMDQ",
    "title": "A computer game box that came with fake police evidence",
    "url": "https://www.youtube.com/shorts/fBTPbHiNMDQ",
    "publish_at": "2026-12-19T22:00:00Z"
+  },
+  {
+   "id": "8DT4ptN8VmM",
+   "title": "Unfinished song scraps became the Beatles' final album finale",
+   "url": "https://www.youtube.com/shorts/8DT4ptN8VmM",
+   "publish_at": "2026-12-20T18:00:00Z",
+   "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/8DT4ptN8VmM.jpg"
   }
  ],
  "run": {
-  "at": "2026-12-19T08:34:55Z",
-  "mode": "morning",
+  "at": "2026-12-19T19:27:39Z",
+  "mode": "evening",
   "ok": true,
-  "produced": 0,
-  "target": 0
+  "produced": 2,
+  "target": 2
  }
 }
