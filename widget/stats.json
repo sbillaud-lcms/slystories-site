@@ -1,13 +1,21 @@
 {
- "at": "2026-12-20T19:20:31Z",
+ "at": "2026-12-21T08:34:58Z",
  "videos": [
+  {
+   "id": "GR4y_gk7NTo",
+   "title": "The tape player Sony sold under three different names",
+   "url": "https://www.youtube.com/shorts/GR4y_gk7NTo",
+   "views": 2,
+   "published_at": "2026-12-20T22:00:38Z",
+   "fetched_at": "2026-12-21T08:32:30+00:00"
+  },
   {
    "id": "8DT4ptN8VmM",
    "title": "Unfinished song scraps became the Beatles' final album finale",
    "url": "https://www.youtube.com/shorts/8DT4ptN8VmM",
-   "views": 0,
+   "views": 8,
    "published_at": "2026-12-20T18:00:31Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "fBTPbHiNMDQ",
@@ -15,23 +23,23 @@
    "url": "https://www.youtube.com/shorts/fBTPbHiNMDQ",
    "views": 1,
    "published_at": "2026-12-19T22:00:22Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "u9OdGPSFZdQ",
    "title": "The filler song that gave Black Sabbath's album its name",
    "url": "https://www.youtube.com/shorts/u9OdGPSFZdQ",
-   "views": 7,
+   "views": 10,
    "published_at": "2026-12-19T18:00:13Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "CGyog3qUTuE",
    "title": "Men in dresses smashed toll gates in 1840s south and west Wales",
    "url": "https://www.youtube.com/shorts/CGyog3qUTuE",
-   "views": 183,
+   "views": 186,
    "published_at": "2026-12-18T22:00:01Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "XNj_2O-gdc8",
@@ -39,31 +47,31 @@
    "url": "https://www.youtube.com/shorts/XNj_2O-gdc8",
    "views": 76,
    "published_at": "2026-12-18T18:00:31Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "dNTC2kFStWQ",
    "title": "A cardboard crowd that scared the Beatles' record label",
    "url": "https://www.youtube.com/shorts/dNTC2kFStWQ",
-   "views": 765,
+   "views": 766,
    "published_at": "2026-12-17T22:00:31Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "lW4XiExcpJM",
    "title": "A DJ played one Queen tape 14 times in two days",
    "url": "https://www.youtube.com/shorts/lW4XiExcpJM",
-   "views": 701,
+   "views": 704,
    "published_at": "2026-12-17T18:00:20Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "83VcVF4FqvA",
    "title": "The clay army's weapons came with makers' names",
    "url": "https://www.youtube.com/shorts/83VcVF4FqvA",
-   "views": 925,
+   "views": 928,
    "published_at": "2026-12-16T22:00:33Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "pHV56FfqqlE",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/pHV56FfqqlE",
    "views": 53,
    "published_at": "2026-12-16T18:00:26Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "GvjWNZPnHgk",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/GvjWNZPnHgk",
    "views": 985,
    "published_at": "2026-12-15T22:00:02Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   },
   {
    "id": "6pykAmIhY6M",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/6pykAmIhY6M",
    "views": 1013,
    "published_at": "2026-12-15T18:00:29Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
-  },
-  {
-   "id": "qMEbg8Xfzik",
-   "title": "Drawing cards for bunks on Metallica's 1986 Swedish tour bus",
-   "url": "https://www.youtube.com/shorts/qMEbg8Xfzik",
-   "views": 987,
-   "published_at": "2026-12-14T22:00:37Z",
-   "fetched_at": "2026-12-20T19:16:20+00:00"
+   "fetched_at": "2026-12-21T08:32:30+00:00"
   }
  ],
  "next": [
-  {
-   "id": "GR4y_gk7NTo",
-   "title": "The tape player Sony sold under three different names",
-   "url": "https://www.youtube.com/shorts/GR4y_gk7NTo",
-   "publish_at": "2026-12-20T22:00:00Z"
-  },
   {
    "id": "Iul2ODEqW7I",
    "title": "A wooden puzzle that stumped its own inventor became a global toy",
    "url": "https://www.youtube.com/shorts/Iul2ODEqW7I",
    "publish_at": "2026-12-21T18:00:00Z",
    "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/Iul2ODEqW7I.jpg"
+  },
+  {
+   "id": "v88nRsHOk_4",
+   "title": "The Slayer singer who once helped patients breathe",
+   "url": "https://www.youtube.com/shorts/v88nRsHOk_4",
+   "publish_at": "2026-12-21T22:00:00Z"
   }
  ],
  "run": {
-  "at": "2026-12-20T19:20:31Z",
-  "mode": "evening",
+  "at": "2026-12-21T08:34:58Z",
+  "mode": "morning",
   "ok": true,
-  "produced": 2,
-  "target": 2
+  "produced": 0,
+  "target": 0
  }
 }
