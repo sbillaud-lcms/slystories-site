@@ -1,13 +1,21 @@
 {
- "at": "2026-12-22T08:35:35Z",
+ "at": "2026-12-22T19:36:10Z",
  "videos": [
+  {
+   "id": "An_DYM6Jzo0",
+   "title": "Apple buried thousands of unsold computers in a Utah landfill",
+   "url": "https://www.youtube.com/shorts/An_DYM6Jzo0",
+   "views": 54,
+   "published_at": "2026-12-22T18:00:34Z",
+   "fetched_at": "2026-12-22T19:17:47+00:00"
+  },
   {
    "id": "v88nRsHOk_4",
    "title": "The Slayer singer who once helped patients breathe",
    "url": "https://www.youtube.com/shorts/v88nRsHOk_4",
-   "views": 1037,
+   "views": 1066,
    "published_at": "2026-12-21T22:00:05Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "Iul2ODEqW7I",
@@ -15,7 +23,7 @@
    "url": "https://www.youtube.com/shorts/Iul2ODEqW7I",
    "views": 306,
    "published_at": "2026-12-21T18:00:15Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "GR4y_gk7NTo",
@@ -23,15 +31,15 @@
    "url": "https://www.youtube.com/shorts/GR4y_gk7NTo",
    "views": 7,
    "published_at": "2026-12-20T22:00:38Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "8DT4ptN8VmM",
    "title": "Unfinished song scraps became the Beatles' final album finale",
    "url": "https://www.youtube.com/shorts/8DT4ptN8VmM",
-   "views": 19,
+   "views": 22,
    "published_at": "2026-12-20T18:00:31Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "fBTPbHiNMDQ",
@@ -39,7 +47,7 @@
    "url": "https://www.youtube.com/shorts/fBTPbHiNMDQ",
    "views": 3,
    "published_at": "2026-12-19T22:00:22Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "u9OdGPSFZdQ",
@@ -47,7 +55,7 @@
    "url": "https://www.youtube.com/shorts/u9OdGPSFZdQ",
    "views": 13,
    "published_at": "2026-12-19T18:00:13Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "CGyog3qUTuE",
@@ -55,7 +63,7 @@
    "url": "https://www.youtube.com/shorts/CGyog3qUTuE",
    "views": 186,
    "published_at": "2026-12-18T22:00:01Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "XNj_2O-gdc8",
@@ -63,7 +71,7 @@
    "url": "https://www.youtube.com/shorts/XNj_2O-gdc8",
    "views": 75,
    "published_at": "2026-12-18T18:00:31Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "dNTC2kFStWQ",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/dNTC2kFStWQ",
    "views": 767,
    "published_at": "2026-12-17T22:00:31Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "lW4XiExcpJM",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/lW4XiExcpJM",
    "views": 703,
    "published_at": "2026-12-17T18:00:20Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   },
   {
    "id": "83VcVF4FqvA",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/83VcVF4FqvA",
    "views": 927,
    "published_at": "2026-12-16T22:00:33Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
-  },
-  {
-   "id": "pHV56FfqqlE",
-   "title": "Nintendo began with hand-made flower playing cards",
-   "url": "https://www.youtube.com/shorts/pHV56FfqqlE",
-   "views": 53,
-   "published_at": "2026-12-16T18:00:26Z",
-   "fetched_at": "2026-12-22T08:33:12+00:00"
+   "fetched_at": "2026-12-22T19:17:47+00:00"
   }
  ],
  "next": [
-  {
-   "id": "An_DYM6Jzo0",
-   "title": "Apple buried thousands of unsold computers in a Utah landfill",
-   "url": "https://www.youtube.com/shorts/An_DYM6Jzo0",
-   "publish_at": "2026-12-22T18:00:00Z",
-   "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/An_DYM6Jzo0.jpg"
-  },
   {
    "id": "40NbhLWL4Fg",
    "title": "The turtle shell clip that kept Gulf divers' noses shut",
    "url": "https://www.youtube.com/shorts/40NbhLWL4Fg",
    "publish_at": "2026-12-22T22:00:00Z"
+  },
+  {
+   "id": "0y8CwszWe9k",
+   "title": "A white guitar wailed the anthem to a thinned-out Woodstock",
+   "url": "https://www.youtube.com/shorts/0y8CwszWe9k",
+   "publish_at": "2026-12-23T18:00:00Z",
+   "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/0y8CwszWe9k.jpg"
   }
  ],
  "run": {
-  "at": "2026-12-22T08:35:35Z",
-  "mode": "morning",
+  "at": "2026-12-22T19:36:10Z",
+  "mode": "evening",
   "ok": true,
-  "produced": 0,
-  "target": 0
+  "produced": 2,
+  "target": 2
  }
 }
