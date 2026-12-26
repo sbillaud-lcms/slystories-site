@@ -1,45 +1,53 @@
 {
- "at": "2026-12-25T19:16:20Z",
+ "at": "2026-12-26T08:35:08Z",
  "videos": [
+  {
+   "id": "Ryw8fCxU3N4",
+   "title": "A Korean metal-type book older than Gutenberg's Bible",
+   "url": "https://www.youtube.com/shorts/Ryw8fCxU3N4",
+   "views": 93,
+   "published_at": "2026-12-25T22:00:23Z",
+   "fetched_at": "2026-12-26T08:33:00+00:00"
+  },
   {
    "id": "2POUzN86JcI",
    "title": "A Roman swamp drain still links to the city's sewers",
    "url": "https://www.youtube.com/shorts/2POUzN86JcI",
-   "views": 38,
+   "views": 184,
    "published_at": "2026-12-25T18:00:16Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "F4g2MFVn-jY",
    "title": "Falling blocks, not Mario, shipped with the Game Boy",
    "url": "https://www.youtube.com/shorts/F4g2MFVn-jY",
-   "views": 175,
+   "views": 193,
    "published_at": "2026-12-24T22:00:07Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "wCVqRnZuK3c",
    "title": "The $6,400 album that punk bands never forgot",
    "url": "https://www.youtube.com/shorts/wCVqRnZuK3c",
-   "views": 428,
+   "views": 495,
    "published_at": "2026-12-24T18:00:07Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "RD_M-RC6TXo",
    "title": "A rowdy rock band got a polish: Highway to Hell, 1979",
    "url": "https://www.youtube.com/shorts/RD_M-RC6TXo",
-   "views": 1005,
+   "views": 1015,
    "published_at": "2026-12-23T22:00:22Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "0y8CwszWe9k",
    "title": "A white guitar wailed the anthem to a thinned-out Woodstock",
    "url": "https://www.youtube.com/shorts/0y8CwszWe9k",
-   "views": 866,
+   "views": 905,
    "published_at": "2026-12-23T18:00:24Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "40NbhLWL4Fg",
@@ -47,15 +55,15 @@
    "url": "https://www.youtube.com/shorts/40NbhLWL4Fg",
    "views": 779,
    "published_at": "2026-12-22T22:00:27Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "An_DYM6Jzo0",
    "title": "Apple buried thousands of unsold computers in a Utah landfill",
    "url": "https://www.youtube.com/shorts/An_DYM6Jzo0",
-   "views": 1051,
+   "views": 1056,
    "published_at": "2026-12-22T18:00:34Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "v88nRsHOk_4",
@@ -63,7 +71,7 @@
    "url": "https://www.youtube.com/shorts/v88nRsHOk_4",
    "views": 1078,
    "published_at": "2026-12-21T22:00:05Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "Iul2ODEqW7I",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/Iul2ODEqW7I",
    "views": 344,
    "published_at": "2026-12-21T18:00:15Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "GR4y_gk7NTo",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/GR4y_gk7NTo",
    "views": 8,
    "published_at": "2026-12-20T22:00:38Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   },
   {
    "id": "8DT4ptN8VmM",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/8DT4ptN8VmM",
    "views": 28,
    "published_at": "2026-12-20T18:00:31Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
-  },
-  {
-   "id": "fBTPbHiNMDQ",
-   "title": "A computer game box that came with fake police evidence",
-   "url": "https://www.youtube.com/shorts/fBTPbHiNMDQ",
-   "views": 6,
-   "published_at": "2026-12-19T22:00:22Z",
-   "fetched_at": "2026-12-25T19:12:09+00:00"
+   "fetched_at": "2026-12-26T08:33:00+00:00"
   }
  ],
  "next": [
-  {
-   "id": "Ryw8fCxU3N4",
-   "title": "A Korean metal-type book older than Gutenberg's Bible",
-   "url": "https://www.youtube.com/shorts/Ryw8fCxU3N4",
-   "publish_at": "2026-12-25T22:00:00Z"
-  },
   {
    "id": "qCjhC0wBfJs",
    "title": "Melted plastic fingertips and a guitar tuned three semitones down",
    "url": "https://www.youtube.com/shorts/qCjhC0wBfJs",
    "publish_at": "2026-12-26T18:00:00Z",
    "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/qCjhC0wBfJs.jpg"
+  },
+  {
+   "id": "VfDGfGYJOLs",
+   "title": "A quarrel in Hamburg led to a Grammy-winning Beatles cover",
+   "url": "https://www.youtube.com/shorts/VfDGfGYJOLs",
+   "publish_at": "2026-12-26T22:00:00Z"
   }
  ],
  "run": {
-  "at": "2026-12-25T19:16:20Z",
-  "mode": "evening",
+  "at": "2026-12-26T08:35:08Z",
+  "mode": "morning",
   "ok": true,
-  "produced": 2,
-  "target": 2
+  "produced": 0,
+  "target": 0
  }
 }
