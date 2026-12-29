@@ -1,45 +1,53 @@
 {
- "at": "2026-12-28T19:18:17Z",
+ "at": "2026-12-29T08:34:48Z",
  "videos": [
+  {
+   "id": "2FVH2Yzky2k",
+   "title": "A Beatle with a raw throat sang this at the end of a long day",
+   "url": "https://www.youtube.com/shorts/2FVH2Yzky2k",
+   "views": 770,
+   "published_at": "2026-12-28T22:00:17Z",
+   "fetched_at": "2026-12-29T08:32:53+00:00"
+  },
   {
    "id": "671B3VpO8hY",
    "title": "The Inca messenger who only ran a short stretch of road",
    "url": "https://www.youtube.com/shorts/671B3VpO8hY",
-   "views": 11,
+   "views": 45,
    "published_at": "2026-12-28T18:00:19Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "rHOcM5d3bCo",
    "title": "Kabuki's founder was a woman, and then women were banned",
    "url": "https://www.youtube.com/shorts/rHOcM5d3bCo",
-   "views": 138,
+   "views": 151,
    "published_at": "2026-12-27T22:00:17Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "uKxpL5-Hf4Y",
    "title": "Fake wood hid the chip inside Atari's 1977 console",
    "url": "https://www.youtube.com/shorts/uKxpL5-Hf4Y",
-   "views": 179,
+   "views": 195,
    "published_at": "2026-12-27T18:00:03Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "VfDGfGYJOLs",
    "title": "A quarrel in Hamburg led to a Grammy-winning Beatles cover",
    "url": "https://www.youtube.com/shorts/VfDGfGYJOLs",
-   "views": 810,
+   "views": 855,
    "published_at": "2026-12-26T22:00:01Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "qCjhC0wBfJs",
    "title": "Melted plastic fingertips and a guitar tuned three semitones down",
    "url": "https://www.youtube.com/shorts/qCjhC0wBfJs",
-   "views": 1559,
+   "views": 1601,
    "published_at": "2026-12-26T18:00:05Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "Ryw8fCxU3N4",
@@ -47,15 +55,15 @@
    "url": "https://www.youtube.com/shorts/Ryw8fCxU3N4",
    "views": 111,
    "published_at": "2026-12-25T22:00:23Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "2POUzN86JcI",
    "title": "A Roman swamp drain still links to the city's sewers",
    "url": "https://www.youtube.com/shorts/2POUzN86JcI",
-   "views": 329,
+   "views": 332,
    "published_at": "2026-12-25T18:00:16Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "F4g2MFVn-jY",
@@ -63,15 +71,15 @@
    "url": "https://www.youtube.com/shorts/F4g2MFVn-jY",
    "views": 248,
    "published_at": "2026-12-24T22:00:07Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "wCVqRnZuK3c",
    "title": "The $6,400 album that punk bands never forgot",
    "url": "https://www.youtube.com/shorts/wCVqRnZuK3c",
-   "views": 562,
+   "views": 564,
    "published_at": "2026-12-24T18:00:07Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "RD_M-RC6TXo",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/RD_M-RC6TXo",
    "views": 1047,
    "published_at": "2026-12-23T22:00:22Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   },
   {
    "id": "0y8CwszWe9k",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/0y8CwszWe9k",
    "views": 911,
    "published_at": "2026-12-23T18:00:24Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
-  },
-  {
-   "id": "40NbhLWL4Fg",
-   "title": "The turtle shell clip that kept Gulf divers' noses shut",
-   "url": "https://www.youtube.com/shorts/40NbhLWL4Fg",
-   "views": 780,
-   "published_at": "2026-12-22T22:00:27Z",
-   "fetched_at": "2026-12-28T19:15:28+00:00"
+   "fetched_at": "2026-12-29T08:32:53+00:00"
   }
  ],
  "next": [
-  {
-   "id": "2FVH2Yzky2k",
-   "title": "A Beatle with a raw throat sang this at the end of a long day",
-   "url": "https://www.youtube.com/shorts/2FVH2Yzky2k",
-   "publish_at": "2026-12-28T22:00:00Z"
-  },
   {
    "id": "_H4-D9EDg20",
    "title": "Warhol drew Debbie Harry on a computer in 1985",
    "url": "https://www.youtube.com/shorts/_H4-D9EDg20",
    "publish_at": "2026-12-29T18:00:00Z",
    "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/_H4-D9EDg20.jpg"
+  },
+  {
+   "id": "ZGc3cC8Mbjk",
+   "title": "Metal biscuits with ears: a 3,300-year-old ship's secret cargo",
+   "url": "https://www.youtube.com/shorts/ZGc3cC8Mbjk",
+   "publish_at": "2026-12-29T22:00:00Z"
   }
  ],
  "run": {
-  "at": "2026-12-28T19:18:17Z",
-  "mode": "evening",
+  "at": "2026-12-29T08:34:48Z",
+  "mode": "morning",
   "ok": true,
-  "produced": 2,
-  "target": 2
+  "produced": 0,
+  "target": 0
  }
 }
