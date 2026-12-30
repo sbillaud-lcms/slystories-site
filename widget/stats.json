@@ -1,29 +1,37 @@
 {
- "at": "2026-12-29T19:33:27Z",
+ "at": "2026-12-30T08:34:22Z",
  "videos": [
+  {
+   "id": "ZGc3cC8Mbjk",
+   "title": "Metal biscuits with ears: a 3,300-year-old ship's secret cargo",
+   "url": "https://www.youtube.com/shorts/ZGc3cC8Mbjk",
+   "views": 76,
+   "published_at": "2026-12-29T22:00:18Z",
+   "fetched_at": "2026-12-30T08:33:09+00:00"
+  },
   {
    "id": "_H4-D9EDg20",
    "title": "Warhol drew Debbie Harry on a computer in 1985",
    "url": "https://www.youtube.com/shorts/_H4-D9EDg20",
-   "views": 61,
+   "views": 311,
    "published_at": "2026-12-29T18:00:15Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "2FVH2Yzky2k",
    "title": "A Beatle with a raw throat sang this at the end of a long day",
    "url": "https://www.youtube.com/shorts/2FVH2Yzky2k",
-   "views": 937,
+   "views": 990,
    "published_at": "2026-12-28T22:00:17Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "671B3VpO8hY",
    "title": "The Inca messenger who only ran a short stretch of road",
    "url": "https://www.youtube.com/shorts/671B3VpO8hY",
-   "views": 48,
+   "views": 52,
    "published_at": "2026-12-28T18:00:19Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "rHOcM5d3bCo",
@@ -31,7 +39,7 @@
    "url": "https://www.youtube.com/shorts/rHOcM5d3bCo",
    "views": 156,
    "published_at": "2026-12-27T22:00:17Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "uKxpL5-Hf4Y",
@@ -39,31 +47,31 @@
    "url": "https://www.youtube.com/shorts/uKxpL5-Hf4Y",
    "views": 206,
    "published_at": "2026-12-27T18:00:03Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "VfDGfGYJOLs",
    "title": "A quarrel in Hamburg led to a Grammy-winning Beatles cover",
    "url": "https://www.youtube.com/shorts/VfDGfGYJOLs",
-   "views": 860,
+   "views": 861,
    "published_at": "2026-12-26T22:00:01Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "qCjhC0wBfJs",
    "title": "Melted plastic fingertips and a guitar tuned three semitones down",
    "url": "https://www.youtube.com/shorts/qCjhC0wBfJs",
-   "views": 1650,
+   "views": 1670,
    "published_at": "2026-12-26T18:00:05Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "Ryw8fCxU3N4",
    "title": "A Korean metal-type book older than Gutenberg's Bible",
    "url": "https://www.youtube.com/shorts/Ryw8fCxU3N4",
-   "views": 111,
+   "views": 112,
    "published_at": "2026-12-25T22:00:23Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "2POUzN86JcI",
@@ -71,7 +79,7 @@
    "url": "https://www.youtube.com/shorts/2POUzN86JcI",
    "views": 332,
    "published_at": "2026-12-25T18:00:16Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "F4g2MFVn-jY",
@@ -79,7 +87,7 @@
    "url": "https://www.youtube.com/shorts/F4g2MFVn-jY",
    "views": 248,
    "published_at": "2026-12-24T22:00:07Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   },
   {
    "id": "wCVqRnZuK3c",
@@ -87,37 +95,29 @@
    "url": "https://www.youtube.com/shorts/wCVqRnZuK3c",
    "views": 564,
    "published_at": "2026-12-24T18:00:07Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
-  },
-  {
-   "id": "RD_M-RC6TXo",
-   "title": "A rowdy rock band got a polish: Highway to Hell, 1979",
-   "url": "https://www.youtube.com/shorts/RD_M-RC6TXo",
-   "views": 1047,
-   "published_at": "2026-12-23T22:00:22Z",
-   "fetched_at": "2026-12-29T19:18:46+00:00"
+   "fetched_at": "2026-12-30T08:33:09+00:00"
   }
  ],
  "next": [
-  {
-   "id": "ZGc3cC8Mbjk",
-   "title": "Metal biscuits with ears: a 3,300-year-old ship's secret cargo",
-   "url": "https://www.youtube.com/shorts/ZGc3cC8Mbjk",
-   "publish_at": "2026-12-29T22:00:00Z"
-  },
   {
    "id": "w7QZjkTx3D8",
    "title": "The uncredited drummer behind Kiss's disco hit",
    "url": "https://www.youtube.com/shorts/w7QZjkTx3D8",
    "publish_at": "2026-12-30T18:00:00Z",
    "thumb": "https://sbillaud-lcms.github.io/slystories-site/widget/thumbs/w7QZjkTx3D8.jpg"
+  },
+  {
+   "id": "QpjY5KR6xHk",
+   "title": "A singer dove into the crowd after a camera, and a riot followed",
+   "url": "https://www.youtube.com/shorts/QpjY5KR6xHk",
+   "publish_at": "2026-12-30T22:00:00Z"
   }
  ],
  "run": {
-  "at": "2026-12-29T19:33:27Z",
-  "mode": "evening",
+  "at": "2026-12-30T08:34:22Z",
+  "mode": "morning",
   "ok": true,
-  "produced": 2,
-  "target": 2
+  "produced": 0,
+  "target": 0
  }
 }
